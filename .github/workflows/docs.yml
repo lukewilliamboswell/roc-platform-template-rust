@@ -28,7 +28,7 @@ jobs:
           sha256-aarch64-darwin: 0e7cc549582871410c4330e9d3f7970515fb83239057c274f524ecdaa15ea05d
       # Used only to reconstruct the 1.2.0 API if its immutable release has no
       # documentation archive. The site script verifies this compiler identity.
-      - uses: lukewilliamboswell/roc-automation/actions/setup-roc-nightly@acc5efdcd929b38e665cd3ae6e694d1c4887f9c7
+      - uses: lukewilliamboswell/roc-automation/actions/setup-roc-nightly@c554614bc0fe370558c10845ba94e9ef355fe11e
         with:
           nightly-tag: nightly-2026-10-28-bad769b
       - name: Render the manual
